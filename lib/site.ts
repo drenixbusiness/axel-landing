@@ -1,4 +1,4 @@
-// Company-wide settings. Contact values below are placeholders: replace them with the real ones.
+// Company-wide settings.
 export const site = {
   name: "Axel Business Networks",
   short: "Axel Business",
@@ -6,8 +6,8 @@ export const site = {
   description:
     "Axel Business Networks builds websites, CRM systems and mobile apps, registers domains, designs logos and supports businesses and startups with reliable technology.",
   contact: {
-    email: "hello@example.com", // TODO: real email
-    phone: "+998 00 000 00 00", // TODO: real phone
+    email: "axelbusinessn@gmail.com",
+    phone: "+998 93 797 89 85",
     location: "Tashkent, Uzbekistan", // TODO: confirm address
     hours: "Mon – Fri, 9:00 – 18:00",
   },
@@ -16,6 +16,7 @@ export const site = {
 export const navLinks = [
   { href: "/services", label: "Services" },
   { href: "/portfolio", label: "Work" },
+  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

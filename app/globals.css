@@ -481,9 +481,9 @@ html.has-fall main .card, html.has-fall .faq details { background: rgba(27, 28, 
   .faq summary { min-height: 58px; padding: 14px 18px; font-size: 16.5px; }
   .faq details p { padding: 0 18px 18px; }
 
-  /* footer: brand, then two link columns side by side, then contact across */
+  /* footer: brand, then Services and Company side by side, then contact across (the email needs the width) */
   .footer { padding: 44px 0 24px; }
-  .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "brand brand" "services company" "services contact"; gap: 28px 20px; }
+  .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "brand brand" "services company" "contact contact"; gap: 28px 20px; }
   .footer__grid > :nth-child(1) { grid-area: brand; display: block; }
   .footer__grid > :nth-child(2) { grid-area: services; }
   .footer__grid > :nth-child(3) { grid-area: company; }

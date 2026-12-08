@@ -4,6 +4,7 @@ import { SiteNav } from "@/components/SiteNav";
 import { Footer } from "@/components/Footer";
 import { ScrollBar } from "@/components/ScrollBar";
 import { site } from "@/lib/site";
+import { siteUrl } from "@/lib/url";
 import "./globals.css";
 
 const heading = Space_Grotesk({
@@ -25,6 +26,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: `${site.name} | ${site.tagline}`, template: `%s | ${site.name}` },
   description: site.description,
   icons: { icon: "/icon.svg" },

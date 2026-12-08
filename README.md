@@ -31,7 +31,7 @@ npm start       # serve the production build
 
 ## Before going live
 
-- Replace the placeholder email, phone and address in `lib/site.ts`.
+- Confirm the office address in `lib/site.ts` (email and phone are the real ones).
 - The brands shown on the laptop screen (Karvon Logistics, Lumo Coffee, Shifo Clinic, Ziyo Learn, Nuri Bakery)
   are concept projects. Swap in real client work in `lib/journey/showcase.ts` and `components/journey/Screens.tsx`.
 - The contact form (`app/api/contact/route.ts`) only logs requests for now. Connect email or Telegram there.
