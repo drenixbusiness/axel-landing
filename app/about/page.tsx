@@ -21,7 +21,6 @@ export default function AboutPage() {
   return (
     <main id="main">
       <PageHero
-        eyebrow="About us"
         title={<>One partner for your <span className="accent">digital side</span></>}
         lead="Axel Business Networks is an IT services company. We design, build and support the websites, systems and apps that businesses run on, and help new ventures get to market."
       />

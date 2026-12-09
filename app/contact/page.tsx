@@ -20,7 +20,6 @@ export default function ContactPage() {
   return (
     <main id="main">
       <PageHero
-        eyebrow="Contact"
         title={<>Let&apos;s talk about <span className="accent">your project</span></>}
         lead="Tell us what you need and we'll get back to you within one business day with questions, ideas and a rough estimate."
       />

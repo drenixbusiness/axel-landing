@@ -12,7 +12,6 @@ export default function PortfolioPage() {
   return (
     <main id="main">
       <PageHero
-        eyebrow="Work"
         title={<>Projects <span className="accent">we build</span></>}
         lead="A look at the kinds of products we design, build and support. Detailed case studies are on the way. Ask us for examples relevant to your project."
       />

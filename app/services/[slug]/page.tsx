@@ -32,7 +32,7 @@ export default async function ServicePage({ params }: Props) {
 
   return (
     <main id="main">
-      <PageHero eyebrow={s.title} title={s.short} lead={s.lead} crumbs={[{ href: "/services", label: "Services" }]}>
+      <PageHero title={s.title} lead={s.lead}>
         <div className="actions" style={{ marginTop: 32 }}>
           <Link prefetch={false} href={`/contact?service=${s.slug}`} className="btn">
             Discuss your project <Icon name="arrow" />

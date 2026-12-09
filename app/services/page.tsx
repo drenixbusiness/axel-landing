@@ -14,7 +14,6 @@ export default function ServicesPage() {
   return (
     <main id="main">
       <PageHero
-        eyebrow="Services"
         title={<>Everything your business <span className="accent">needs online</span></>}
         lead="Eight services, one team. Start with a single project or hand us your whole digital side: the domain, the website and the CRM your sales team lives in."
       />

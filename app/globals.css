@@ -294,9 +294,6 @@ a.card:hover { border-color: rgba(255,122,0,.4); transform: translateY(-3px); }
   background: radial-gradient(circle, rgba(255,122,0,.22), transparent 65%);
 }
 .page-hero .container { position: relative; z-index: 1; }
-.crumbs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 22px; font-size: 14px; color: var(--subtle); }
-.crumbs a { color: var(--muted); }
-.crumbs a:hover { color: var(--text); }
 .page-hero .h1 { max-width: 16ch; }
 .page-hero .lead { margin-top: 22px; }
 .page-hero .actions { margin-top: 32px; }
@@ -476,7 +473,6 @@ html.has-fall main .card, html.has-fall .faq details { background: rgba(27, 28, 
   .page-hero { padding: 30px 0 28px; }
   .page-hero .lead { margin-top: 16px; }
   .page-hero .actions { margin-top: 24px; }
-  .crumbs { margin-bottom: 16px; }
 
   .faq summary { min-height: 58px; padding: 14px 18px; font-size: 16.5px; }
   .faq details p { padding: 0 18px 18px; }
