@@ -85,17 +85,10 @@ export default async function PostPage({ params }: Props) {
       <article>
         <header className="page-hero post-hero">
           <div className="container post-wrap">
-            <nav className="crumbs fade-up" aria-label="Breadcrumb">
-              <Link prefetch={false} href="/">Home</Link>
-              <span aria-hidden="true">/</span>
-              <Link prefetch={false} href="/blog">Blog</Link>
-              <span aria-hidden="true">/</span>
-              <span aria-current="page">{post.category}</span>
-            </nav>
-            <span className="eyebrow fade-up" style={{ "--d": "60ms" } as React.CSSProperties}>{post.category}</span>
             <h1 className="post-title fade-up" style={{ "--d": "120ms" } as React.CSSProperties}>{post.title}</h1>
             <p className="lead fade-up" style={{ "--d": "200ms" } as React.CSSProperties}>{post.excerpt}</p>
             <p className="post-meta fade-up" style={{ "--d": "260ms" } as React.CSSProperties}>
+              <span>{post.category}</span>
               <time dateTime={post.date}>{formatDate(post.date)}</time>
               <span>{minutes} min read</span>
               <span>Axel team</span>
