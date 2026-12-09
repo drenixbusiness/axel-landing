@@ -18,6 +18,7 @@ export default function BlogPage() {
     <main id="main">
       <PageHero
         eyebrow="Blog"
+        trail={false}
         title={<>Notes on technology <span className="accent">that pays off</span></>}
         lead="Practical writing on websites, CRM, apps and the everyday IT behind a growing business. Short, honest and useful this week, not someday."
       />
